@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "FinTrack — Controle Financeiro Zero-Knowledge",
-  "short_name": "FinTrack",
+  "name": "Meu Cascalho — Controle Financeiro Pessoal",
+  "short_name": "Meu Cascalho",
   "description": "Controle financeiro pessoal e patrimonial com orçamento 50/30/20, caixinhas com juros compostos, contracheque, cartões e planejamento FIRE — 100% offline, zero telemetria.",
   "start_url": "./",
   "scope": "./",

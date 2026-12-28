@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fintrack-v4-shell-3';
+const CACHE_NAME = 'meu-cascalho-v4-shell-1';
 const PRECACHE_URLS = [
   './',
   './index.html',
