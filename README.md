@@ -1,2 +1,79 @@
-# fintrack-app
-FinTrack — App de controle financeiro pessoal offline para Web (PWA), Android e iPhone. Todos os direitos reservados.
+<h1 align="center">FinTrack</h1>
+
+<p align="center">
+  <strong>Controle financeiro pessoal simples, completo e 100% no seu dispositivo.</strong><br />
+  Seus dados nunca saem do seu celular ou computador — sem cadastro, sem nuvem obrigatória e sem rastreamento.
+</p>
+
+<p align="center">
+  <a href="https://ramonzitooo.github.io/fintrack-app/">
+    <img alt="Abrir Web App (PWA)" src="https://img.shields.io/badge/Web_App_(PWA)-Abrir_agora-006D44?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/Ramonzitooo/fintrack-app/releases/latest">
+    <img alt="Baixar para Android (APK)" src="https://img.shields.io/badge/Android-Baixar_APK-15803D?style=for-the-badge&logo=android&logoColor=white" />
+  </a>
+  <a href="#iphone-e-ipad-ios">
+    <img alt="Instalar no iPhone / iPad" src="https://img.shields.io/badge/iPhone_%2F_iPad-Instalar_via_Safari-0F172A?style=for-the-badge&logo=apple&logoColor=white" />
+  </a>
+  <a href="https://github.com/Ramonzitooo/fintrack-app/releases">
+    <img alt="Downloads e Versões no GitHub" src="https://img.shields.io/badge/GitHub-Releases_%26_Offline-3D6373?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## Escolha como usar
+
+| Plataforma | Como acessar | Link |
+| :--- | :--- | :--- |
+| **Web App (PWA)** | Use direto no navegador (funciona offline e pode ser instalado) | [Abrir FinTrack Online](https://ramonzitooo.github.io/fintrack-app/) |
+| **Android (APK)** | Baixe o instalador oficial assinado nas Releases | [Última versão para Android](https://github.com/Ramonzitooo/fintrack-app/releases/latest) |
+| **iPhone e iPad** | Instale na Tela de Início direto pelo Safari | [Ver passo a passo](#iphone-e-ipad-ios) |
+| **Computador (Offline)** | Baixe o arquivo único para abrir sem internet | [Ver Releases no GitHub](https://github.com/Ramonzitooo/fintrack-app/releases) |
+
+---
+
+## O que o FinTrack faz por você
+
+- **Visão real do seu dinheiro hoje:** mostra quanto está realmente livre depois de contas a pagar, além da estimativa segura para gastar por dia até o próximo pagamento.
+- **Orçamento claro e limites por categoria:** acompanhe despesas essenciais, estilo de vida e reservas, recebendo alertas imediatos quando uma categoria passa do limite.
+- **Cartões de crédito sem surpresa:** acompanhe faturas abertas e fechadas, controle prazos de fechamento/vencimento e compare compras à vista vs. parceladas.
+- **Contas, metas e planejamento:** organize múltiplas contas bancárias, reservas de emergência, metas com juros compostos, quitação de dívidas e contracheque.
+- **Importação de extratos e backups seguros:** importe extratos OFX/CSV localmente, exporte planilhas/relatórios e proteja seus dados com cofre criptografado por senha e Modo Privacidade.
+
+---
+
+## Como instalar em cada plataforma
+
+### Web / Computador (PWA ou Offline)
+1. **Online (recomendado):** acesse [ramonzitooo.github.io/fintrack-app](https://ramonzitooo.github.io/fintrack-app/) e clique em **Instalar aplicativo** na barra lateral ou no navegador.
+2. **Offline (arquivo único):** baixe `fintrack-standalone.html` na página de [Releases](https://github.com/Ramonzitooo/fintrack-app/releases/latest) e abra direto no navegador.
+
+### Android
+- **Pelo APK oficial:**
+  1. Acesse [Releases mais recentes](https://github.com/Ramonzitooo/fintrack-app/releases/latest) e baixe o arquivo `fintrack-vX.Y.Z-android.apk`.
+  2. Abra o arquivo baixado e permita a instalação pelo navegador/gerenciador de arquivos se solicitado.
+  3. Confira a integridade opcionalmente com o arquivo `SHA256SUMS.txt` da mesma release.
+- **Ou como Web App (Chrome):** abra [ramonzitooo.github.io/fintrack-app](https://ramonzitooo.github.io/fintrack-app/), toque no menu `⋮` e escolha **Instalar aplicativo**.
+
+### iPhone e iPad (iOS)
+1. Abra [ramonzitooo.github.io/fintrack-app](https://ramonzitooo.github.io/fintrack-app/) no **Safari**.
+2. Toque no botão **Compartilhar** (ícone de quadrado com seta para cima).
+3. Toque em **Adicionar à Tela de Início** e confirme em **Adicionar**.
+4. O ícone do **FinTrack** aparecerá na sua Tela de Início e abrirá em tela cheia, funcionando offline.
+
+> *Por se tratar de um aplicativo com dados salvos localmente no dispositivo, faça backups periódicos pela opção **Backup** dentro do app antes de trocar de aparelho ou reinstalar.*
+
+---
+
+## Privacidade
+
+O FinTrack foi criado para funcionar localmente no seu aparelho: não exige criação de conta, não exibe anúncios e não envia seus lançamentos financeiros para servidores externos.
+
+---
+
+## Licença e Direitos Autorais
+
+**© 2026 Ramon Cavalcanti — Todos os direitos reservados.**
+
+Este repositório é destinado exclusivamente à distribuição oficial do **FinTrack** para usuários finais. O código-fonte não é público. É proibida a cópia, modificação, redistribuição, engenharia reversa para reprodução ou uso comercial sem autorização expressa por escrito do titular. Consulte o arquivo [`LICENSE`](./LICENSE) para os termos completos.
