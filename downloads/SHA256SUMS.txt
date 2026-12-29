@@ -1,3 +1,3 @@
-95c0645a0d1282588ba248f5add08826deaa5b0b3f916e5ad7318ae9faff0892  meu-cascalho-v4.3.1-android.apk
-c2f8fb61533955417a750fd9081d0cf9ecc854ddd128fa0c38ce8088ee00134c  meu-cascalho-standalone.html
+8ad91d87585d82267aa512d0dc8009422e9203ff2ab32dc7cfb0b273254066aa  meu-cascalho-v4.4.0-android.apk
+53579112e424e96f07b5f52e5be16dd5d36b7fb8ae0c4f6a04a41794ee8f15af  meu-cascalho-standalone.html
 fbcc3ec4f7b2cee088e65272e6ce5838630abb860350abbf87c8501937b7d7db  meu-cascalho-legacy-vault.html

@@ -1,0 +1,14 @@
+{
+  "version": "4.4.0",
+  "versionCode": 40400,
+  "publishedAt": "2026-12-29T19:21:13Z",
+  "releaseUrl": "https://github.com/Ramonzitooo/meu-cascalho/releases/tag/v4.4.0",
+  "apkUrl": "https://ramonzitooo.github.io/meu-cascalho/downloads/meu-cascalho-v4.4.0-android.apk",
+  "apkSha256": "8ad91d87585d82267aa512d0dc8009422e9203ff2ab32dc7cfb0b273254066aa",
+  "apkSizeBytes": 1938184,
+  "notes": [
+    "Aviso automático dentro do app sempre que houver nova versão no GitHub.",
+    "Atualização em 1 toque no Android (download com verificação SHA-256 + instalador nativo) e no PWA.",
+    "Botão Atualizações do app na aba Mais para checar a versão a qualquer momento."
+  ]
+}
