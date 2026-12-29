@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meu-cascalho-v4-shell-3';
+const CACHE_NAME = 'meu-cascalho-v4-shell-4';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -63,6 +63,10 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (isLocalApiBypassPath(requestUrl.pathname)) {
+    return;
+  }
+
+  if (requestUrl.pathname.includes('/downloads/')) {
     return;
   }
 
