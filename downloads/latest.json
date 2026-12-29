@@ -1,14 +1,14 @@
 {
-  "version": "4.4.0",
-  "versionCode": 40400,
-  "publishedAt": "2026-12-29T19:21:13Z",
-  "releaseUrl": "https://github.com/Ramonzitooo/meu-cascalho/releases/tag/v4.4.0",
-  "apkUrl": "https://ramonzitooo.github.io/meu-cascalho/downloads/meu-cascalho-v4.4.0-android.apk",
-  "apkSha256": "8ad91d87585d82267aa512d0dc8009422e9203ff2ab32dc7cfb0b273254066aa",
-  "apkSizeBytes": 1938184,
+  "version": "4.5.0",
+  "versionCode": 40500,
+  "publishedAt": "2026-12-29T22:24:35Z",
+  "releaseUrl": "https://github.com/Ramonzitooo/meu-cascalho/releases/tag/v4.5.0",
+  "apkUrl": "https://ramonzitooo.github.io/meu-cascalho/downloads/meu-cascalho-v4.5.0-android.apk",
+  "apkSha256": "3c2c6aa61ab311fe6fd09b7ac262bde0cdeb94c15869c40778e5fbd30ba10793",
+  "apkSizeBytes": 2083508,
   "notes": [
-    "Aviso automático dentro do app sempre que houver nova versão no GitHub.",
-    "Atualização em 1 toque no Android (download com verificação SHA-256 + instalador nativo) e no PWA.",
-    "Botão Atualizações do app na aba Mais para checar a versão a qualquer momento."
+    "Bloqueio por digital, rosto, PIN, senha ou padrão do Android (integrado ao Cofre Zero-Knowledge via AndroidKeyStore).",
+    "Material Design 3 para celular e tablet Android: barra inferior com indicador pill, FAB squircle, abas em pill no tablet e suporte a multi-janela.",
+    "Barras de status e navegação sincronizadas com tema claro, escuro e AMOLED, mais gesto/botão Voltar nativo."
   ]
 }
