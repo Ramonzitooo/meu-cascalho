@@ -35,11 +35,13 @@
 
 ## O que o Meu Cascalho faz por você
 
-- **Visão real do seu dinheiro hoje:** mostra quanto está realmente livre depois de contas a pagar, além da estimativa segura para gastar por dia até o próximo pagamento.
-- **Orçamento claro e limites por categoria:** acompanhe despesas essenciais, estilo de vida e reservas, recebendo alertas imediatos quando uma categoria passa do limite.
-- **Cartões de crédito sem surpresa:** acompanhe faturas abertas e fechadas, controle prazos de fechamento/vencimento e compare compras à vista vs. parceladas.
-- **Contas, metas e planejamento:** organize múltiplas contas bancárias, reservas de emergência, metas com juros compostos, quitação de dívidas e contracheque.
-- **Importação de extratos e backups seguros:** importe extratos OFX/CSV localmente, exporte planilhas/relatórios e proteja seus dados com cofre criptografado por senha e Modo Privacidade.
+- **Visão real do seu dinheiro hoje (tela personalizável):** mostra quanto está realmente livre depois de contas a pagar, além da estimativa segura para gastar por dia até o próximo pagamento — com blocos reordenáveis e modo compacto para celular.
+- **Calculadora rápida e classificação inteligente:** faça contas direto no campo de valor e ensine o app a categorizar lançamentos recorrentes automaticamente.
+- **Orçamento claro, limites e histórico (6–12 meses):** acompanhe despesas essenciais, estilo de vida e reservas, veja sua aderência aos limites mês a mês e monitore o custo mensal e anual de todas as assinaturas.
+- **Busca global, subcategorias e notas:** pesquise lançamentos em todos os meses por texto ou faixa de valor e organize gastos com subcategorias personalizadas e anotações.
+- **Reembolsos, divisor de conta e eventos:** divida contas entre várias pessoas sem distorcer o gasto real do mês, acompanhe o mapa de calor diário de gastos e crie orçamentos por período livre (viagens, reformas e eventos).
+- **Cartões, contas, metas e planejamento:** gerencie faturas abertas e fechadas, compare à vista vs. parcelado, acompanhe múltiplas contas, caixinhas com juros compostos, dívidas e contracheque.
+- **Experiência mobile completa e privacidade:** Modo Escuro AMOLED (`#000000`), atalhos rápidos no ícone do app, lembretes locais de vencimento (100% offline), importação local de extratos OFX/CSV, backups verificados, Modo Privacidade e Cofre criptografado com bloqueio automático ao sair do app.
 
 ---
 
