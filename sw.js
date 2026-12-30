@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meu-cascalho-v4-shell-5';
+const CACHE_NAME = 'meu-cascalho-v4-shell-6';
 const PRECACHE_URLS = [
   './',
   './index.html',

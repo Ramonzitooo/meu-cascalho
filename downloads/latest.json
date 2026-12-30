@@ -1,14 +1,15 @@
 {
-  "version": "4.5.0",
-  "versionCode": 40500,
-  "publishedAt": "2026-12-29T22:24:35Z",
-  "releaseUrl": "https://github.com/Ramonzitooo/meu-cascalho/releases/tag/v4.5.0",
-  "apkUrl": "https://ramonzitooo.github.io/meu-cascalho/downloads/meu-cascalho-v4.5.0-android.apk",
-  "apkSha256": "3c2c6aa61ab311fe6fd09b7ac262bde0cdeb94c15869c40778e5fbd30ba10793",
-  "apkSizeBytes": 2083508,
+  "version": "4.6.0",
+  "versionCode": 40600,
+  "publishedAt": "2026-12-30T15:07:33Z",
+  "releaseUrl": "https://github.com/Ramonzitooo/meu-cascalho/releases/tag/v4.6.0",
+  "apkUrl": "https://ramonzitooo.github.io/meu-cascalho/downloads/meu-cascalho-v4.6.0-android.apk",
+  "apkSha256": "7e7a9e2587764a848098bca570fdd0b48dbbf3a5816ea5d05cb927585f30fc99",
+  "apkSizeBytes": 2110986,
   "notes": [
-    "Bloqueio por digital, rosto, PIN, senha ou padrão do Android (integrado ao Cofre Zero-Knowledge via AndroidKeyStore).",
-    "Material Design 3 para celular e tablet Android: barra inferior com indicador pill, FAB squircle, abas em pill no tablet e suporte a multi-janela.",
-    "Barras de status e navegação sincronizadas com tema claro, escuro e AMOLED, mais gesto/botão Voltar nativo."
+    "Widget nativo Android Material Design 3 (3×2) com saldo livre, diária segura, proteção fail-closed de privacidade e atalho + Gasto em 1 toque.",
+    "Saúde do Mês (0–100) com 4 pilares, alertas acionáveis na tela Hoje e tabela comparativa por categoria no relatório impresso.",
+    "Saúde do backup com lembretes locais offline semanais/mensais (sem expor valores), chips rápidos de categoria, snackbar/bottom sheet M3 e hápticos nativos.",
+    "Carregamento sob demanda (code-splitting) dos modais de Atualizações e Atalhos de Teclado."
   ]
 }
