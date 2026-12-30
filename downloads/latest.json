@@ -1,15 +1,14 @@
 {
-  "version": "4.6.0",
-  "versionCode": 40600,
-  "publishedAt": "2026-12-30T15:07:33Z",
-  "releaseUrl": "https://github.com/Ramonzitooo/meu-cascalho/releases/tag/v4.6.0",
-  "apkUrl": "https://ramonzitooo.github.io/meu-cascalho/downloads/meu-cascalho-v4.6.0-android.apk",
-  "apkSha256": "7e7a9e2587764a848098bca570fdd0b48dbbf3a5816ea5d05cb927585f30fc99",
-  "apkSizeBytes": 2110986,
+  "version": "4.6.1",
+  "versionCode": 40601,
+  "publishedAt": "2026-12-30T15:54:26Z",
+  "releaseUrl": "https://github.com/Ramonzitooo/meu-cascalho/releases/tag/v4.6.1",
+  "apkUrl": "https://ramonzitooo.github.io/meu-cascalho/downloads/meu-cascalho-v4.6.1-android.apk",
+  "apkSha256": "32ee91e12979a15a2bec4f3ea4bcaf393d77d005278376461aaf7783135362be",
+  "apkSizeBytes": 2111206,
   "notes": [
-    "Widget nativo Android Material Design 3 (3×2) com saldo livre, diária segura, proteção fail-closed de privacidade e atalho + Gasto em 1 toque.",
-    "Saúde do Mês (0–100) com 4 pilares, alertas acionáveis na tela Hoje e tabela comparativa por categoria no relatório impresso.",
-    "Saúde do backup com lembretes locais offline semanais/mensais (sem expor valores), chips rápidos de categoria, snackbar/bottom sheet M3 e hápticos nativos.",
-    "Carregamento sob demanda (code-splitting) dos modais de Atualizações e Atalhos de Teclado."
+    "Corrige a sobreposição do topo do app (Meu Cascalho, privacidade e + Registrar Gasto) com a barra de status do Android.",
+    "Padding nativo de área segura (barra de status, recorte de câmera, barra de navegação e teclado) sincronizado com tema claro, escuro e AMOLED.",
+    "Ajuste do cabeçalho fixo com área segura no iOS e PWA instalado."
   ]
 }
