@@ -35,13 +35,21 @@
 
 ## O que o Meu Cascalho faz por você
 
+> **Versão atual: `v4.6.0`** — confira todas as novidades nas [Releases oficiais](https://github.com/Ramonzitooo/meu-cascalho/releases/latest).
+
 - **Visão real do seu dinheiro hoje (tela personalizável):** mostra quanto está realmente livre depois de contas a pagar, além da estimativa segura para gastar por dia até o próximo pagamento — com blocos reordenáveis e modo compacto para celular.
+- **Termômetro de Saúde do Mês (0–100):** acompanha automaticamente o equilíbrio do seu orçamento com nota de 0 a 100 e alertas acionáveis 100% offline, direto no aparelho.
+- **Atualizações em 1 toque (Android e PWA):** aviso automático quando sai uma nova versão, com download e atualização dentro do próprio app sem perder seus dados salvos (incluindo verificação de integridade no Android).
+- **Segurança reforçada e Biometria no Android:** bloqueio por **Digital, Rosto, PIN, Senha ou Padrão** no Android integrado ao Cofre criptografado, Modo Privacidade com 1 toque e bloqueio automático ao sair do app.
+- **Material Design 3 para celular e tablet Android:** interface adaptada com barra inferior, botão flutuante (`+`), abas em pill, suporte ao gesto Voltar nativo e **Modo Escuro AMOLED (`#000000`)**.
+- **Widget nativo na tela inicial do Android:** consulte seu resumo financeiro direto na tela inicial com proteção automática de privacidade e atalho rápido **`+ Gasto`** para registrar despesas em segundos.
+- **Backup consciente e relatório mensal comparativo em PDF:** indicador e lembrete local periódico para manter seus backups em dia, além de relatório mensal comparativo pronto para salvar em PDF ou imprimir.
 - **Calculadora rápida e classificação inteligente:** faça contas direto no campo de valor e ensine o app a categorizar lançamentos recorrentes automaticamente.
 - **Orçamento claro, limites e histórico (6–12 meses):** acompanhe despesas essenciais, estilo de vida e reservas, veja sua aderência aos limites mês a mês e monitore o custo mensal e anual de todas as assinaturas.
 - **Busca global, subcategorias e notas:** pesquise lançamentos em todos os meses por texto ou faixa de valor e organize gastos com subcategorias personalizadas e anotações.
 - **Reembolsos, divisor de conta e eventos:** divida contas entre várias pessoas sem distorcer o gasto real do mês, acompanhe o mapa de calor diário de gastos e crie orçamentos por período livre (viagens, reformas e eventos).
 - **Cartões, contas, metas e planejamento:** gerencie faturas abertas e fechadas, compare à vista vs. parcelado, acompanhe múltiplas contas, caixinhas com juros compostos, dívidas e contracheque.
-- **Experiência mobile completa e privacidade:** Modo Escuro AMOLED (`#000000`), atalhos rápidos no ícone do app, lembretes locais de vencimento (100% offline), importação local de extratos OFX/CSV, backups verificados, Modo Privacidade e Cofre criptografado com bloqueio automático ao sair do app.
+- **Importação offline e lembretes locais:** importe extratos e faturas em OFX/CSV localmente, conte com lembretes de vencimento 100% offline e atalhos rápidos no ícone do app.
 
 ---
 
