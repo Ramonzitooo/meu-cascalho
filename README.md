@@ -35,7 +35,7 @@
 
 ## O que o Meu Cascalho faz por você
 
-> **Versão atual: `v4.6.0`** — confira todas as novidades nas [Releases oficiais](https://github.com/Ramonzitooo/meu-cascalho/releases/latest).
+> **Versão atual: `v4.6.1`** — confira todas as novidades nas [Releases oficiais](https://github.com/Ramonzitooo/meu-cascalho/releases/latest).
 
 - **Visão real do seu dinheiro hoje (tela personalizável):** mostra quanto está realmente livre depois de contas a pagar, além da estimativa segura para gastar por dia até o próximo pagamento — com blocos reordenáveis e modo compacto para celular.
 - **Termômetro de Saúde do Mês (0–100):** acompanha automaticamente o equilíbrio do seu orçamento com nota de 0 a 100 e alertas acionáveis 100% offline, direto no aparelho.
